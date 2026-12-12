@@ -1,0 +1,10 @@
+PROYECTO: MiCurriculumHTML
+
+1. Abre esta carpeta en Visual Studio Code.
+2. Coloca tu fotografía dentro de la carpeta img y nómbrala perfil.jpg.
+3. Abre index.html con un navegador para revisar la página.
+4. Antes de publicar, reemplaza los textos entre corchetes y TU_CORREO@ejemplo.com
+   por información real que desees hacer pública.
+5. No publiques datos sensibles como cédula, domicilio exacto o documentos personales.
+
+El proyecto utiliza únicamente HTML5 y no incluye CSS ni JavaScript.

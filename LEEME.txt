@@ -1,10 +1,31 @@
 PROYECTO: MiCurriculumHTML
 
-1. Abre esta carpeta en Visual Studio Code.
-2. Coloca tu fotografía dentro de la carpeta img y nómbrala perfil.jpg.
-3. Abre index.html con un navegador para revisar la página.
-4. Antes de publicar, reemplaza los textos entre corchetes y TU_CORREO@ejemplo.com
-   por información real que desees hacer pública.
-5. No publiques datos sensibles como cédula, domicilio exacto o documentos personales.
+ARCHIVOS DEL PROYECTO
+- index.html: página principal de la hoja de vida.
+- img/perfil.jpg: aquí debe ir tu fotografía.
 
-El proyecto utiliza únicamente HTML5 y no incluye CSS ni JavaScript.
+IMPORTANTE: COLOCAR LA FOTOGRAFÍA
+1. Abre esta carpeta en Visual Studio Code.
+2. Copia tu fotografía dentro de la carpeta llamada img.
+3. Cambia el nombre de la fotografía exactamente a perfil.jpg.
+4. Verifica que la ruta quede así: img/perfil.jpg.
+5. Abre index.html en un navegador para comprobar que se vea la fotografía.
+
+PUBLICAR O ACTUALIZAR EN GITHUB
+1. Sube index.html a la raíz del repositorio.
+2. Sube la carpeta img con el archivo perfil.jpg dentro.
+3. Comprueba que el repositorio tenga esta estructura:
+
+   MiCurriculumHTML/
+   |-- index.html
+   |-- LEEME.txt
+   |-- img/
+       |-- perfil.jpg
+
+4. En GitHub Pages, comprueba que la publicación esté activada desde Settings > Pages.
+5. Espera unos minutos y actualiza la página publicada con Ctrl + F5.
+
+NOTA
+El nombre distingue mayúsculas y minúsculas en GitHub Pages.
+Usa exactamente perfil.jpg, no Perfil.JPG, perfil.jpeg ni foto.jpg.
+No publiques datos sensibles como número de cédula, domicilio exacto o documentos personales.
